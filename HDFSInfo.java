@@ -32,3 +32,5 @@ public class HDFSInfo {
  fs.close();
  }
 }
+
+//testS
