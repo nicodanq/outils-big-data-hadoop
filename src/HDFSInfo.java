@@ -24,7 +24,7 @@ public class HDFSInfo {
  System.out.println(blocks.length + " blocs :");
  for (BlockLocation blocloc: blocks) {
  System.out.println(
- "\t" + blocloc.getLength()+ " - "+ blocloc.getHosts()
+ "\t" + blocloc.getLength()+ " - "+ String.join(", ", blocloc.getHosts())
  );
  }
  }
