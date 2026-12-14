@@ -11,7 +11,7 @@ public class HDFSInfo {
  Configuration conf = new Configuration();
  FileSystem fs = FileSystem.get(conf);
  /* nom du fichier a lire dans le HDFS */
- Path nomcomplet = new Path("ZAMMOURI/purchases.txt");
+ Path nomcomplet = new Path("/nicolas/purchases.txt");
  if (! fs.exists(nomcomplet)) {
  System.out.println("Le fichier n'existe pas");
  } else {
